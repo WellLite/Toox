@@ -1,0 +1,240 @@
+{
+  "main": {
+    "id": "96bad974d42f4f74",
+    "type": "split",
+    "children": [
+      {
+        "id": "c444dd899b1cf858",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5eaebef40e45b58e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "raw/articles/Oxford Admissions Timeline 2027 Entry.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Oxford Admissions Timeline 2027 Entry"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "10d094ff73ee18a1",
+    "type": "split",
+    "children": [
+      {
+        "id": "1077ab24a5bbf89e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b34b4ac84ce84e7f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ff66380bf78ee4de",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2ae3c31dcce7bb84",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 246.5
+  },
+  "right": {
+    "id": "53dcb7cb0cf7d76d",
+    "type": "split",
+    "children": [
+      {
+        "id": "dc00f82e185f30ad",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "446818b75d588760",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "dcca36e7307df642",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "1acf04adf51c4ce6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "5858b023d03028db",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "5fc7ce7b042d6d20",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f53f74aabbb59676",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "AGENTS.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of AGENTS"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "terminal:Open terminal": false,
+      "obsidian-git:Open Git source control": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "b34b4ac84ce84e7f",
+  "lastOpenFiles": [
+    "wiki/questions/如何使用这个 Vault.md",
+    "raw/articles/Oxford Guide for Applicants.md",
+    "raw/articles/Oxford Computer Science and Philosophy Course Page.md",
+    "raw/articles/Oxford Computer Science Course Page.md",
+    "raw/articles/Oxford Mathematics and Philosophy Course Page.md",
+    "wiki/maps/TMUA MAT Practice Sequence.md",
+    "wiki/syntheses/2027 Entry Oxford TMUA Fact Baseline.md",
+    "wiki/comparisons/index.md",
+    "wiki/comparisons/Oxford TMUA Course Requirements Comparison.md",
+    "wiki/sources/Oxford Mathematical Institute TMUA.md",
+    "wiki/sources/Oxford Computer Science and Philosophy Course Page.md",
+    "wiki/sources/Oxford Computer Science Course Page.md",
+    "raw/articles/Oxford Mathematical Institute TMUA.md",
+    "raw/articles/Oxford MAT Past Papers.md",
+    "raw/articles/Oxford Applying.md",
+    "raw/articles/Oxford Admissions Tests 2027 Entry.md",
+    "raw/articles/Oxford Admissions Requirements.md",
+    "raw/books/MAT-TMUA-Mathematics-Textbook-ZH.md",
+    "maintenance/lint-reports/2026-05-05 Wiki Lint Report.md",
+    "maintenance/lint-reports/2026-05-04 Wiki Lint Report.md",
+    "maintenance/lint-reports/2026-05-03 Wiki Lint Report.md",
+    "maintenance/lint-reports/2026-05-02 Wiki Lint Report.md",
+    "maintenance/lint-reports/2026-05-01 Wiki Lint Report.md",
+    "maintenance/lint-reports/2026-04-30 MathJax Formatting Report.md",
+    "raw/books/MAT-TMUA-Mathematics-Textbook-EN.md",
+    "wiki/overview.md",
+    "wiki/concepts/mat-tmua/reasoning",
+    "wiki/concepts/mat-tmua/probability",
+    "wiki/concepts/mat-tmua/geometry",
+    "wiki/concepts/mat-tmua/functions",
+    "wiki/concepts/mat-tmua/discrete",
+    "wiki/concepts/mat-tmua/calculus",
+    "wiki/concepts/mat-tmua/algebra",
+    "wiki/concepts/mat-tmua",
+    "raw/assets/admissions-tests/MAT/MAT-2015.pdf",
+    "raw/assets/admissions-tests/MAT/Test-2023b.pdf",
+    "wiki/Untitled.canvas",
+    "Untitled.canvas",
+    "Untitled 1.canvas"
+  ]
+}

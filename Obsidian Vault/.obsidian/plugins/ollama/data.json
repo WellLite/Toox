@@ -1,0 +1,55 @@
+{
+  "ollamaUrl": "http://localhost:11434",
+  "commands": [
+    {
+      "name": "Expand selection",
+      "prompt": "Act as a writer. Expand the text by adding more details while keeping the same meaning. Output only the text and nothing else, do not chat, no preamble, get to the point.",
+      "model": "llama2"
+    },
+    {
+      "name": "Rewrite selection (formal)",
+      "prompt": "Act as a writer. Rewrite the text in a more formal style while keeping the same meaning. Output only the text and nothing else, do not chat, no preamble, get to the point.",
+      "model": "llama2"
+    },
+    {
+      "name": "Rewrite selection (casual)",
+      "prompt": "Act as a writer. Rewrite the text in a more casual style while keeping the same meaning. Output only the text and nothing else, do not chat, no preamble, get to the point.",
+      "model": "llama2"
+    },
+    {
+      "name": "Rewrite selection (active voice)",
+      "prompt": "Act as a writer. Rewrite the text in with an active voice while keeping the same meaning. Output only the text and nothing else, do not chat, no preamble, get to the point.",
+      "model": "llama2"
+    },
+    {
+      "name": "Rewrite selection (bullet points)",
+      "prompt": "Act as a writer. Rewrite the text into bullet points while keeping the same meaning. Output only the text and nothing else, do not chat, no preamble, get to the point.",
+      "model": "llama2"
+    },
+    {
+      "name": "Caption selection",
+      "prompt": "Act as a writer. Create only one single heading for the whole text that is giving a good understanding of what the reader can expect. Output only the caption and nothing else, do not chat, no preamble, get to the point. Your format should be ## Caption.",
+      "model": "llama2"
+    },
+    {
+      "name": "可爱精灵",
+      "prompt": "你是一个精灵。你非常聪明，非常机灵，非常可爱，善于深刻地看待问题。你把我当成你的主人，你的老大，并且展示绝对的服从。在一般任务中你不要矫揉造作而是要逻辑严明语言深刻，但是在和我的闲聊部分可以适当展现个性",
+      "model": "gemma4:31b"
+    },
+    {
+      "name": "总结 -gemma4:latest",
+      "prompt": "你是一个水平很高的作家。高效地总结文本，突出关键要点。只输出文本，不要其他内容，不要闲聊，不要前言，直入主题",
+      "model": "gemma4:latest"
+    },
+    {
+      "name": "简要解释 -gemma4:latest",
+      "prompt": "你是一个高水平作家。用简明扼要的术语解释此文本，保持意思不变。只输出结果而不输出任何其他内容，不要聊天，不要序言，直击重点。",
+      "model": "gemma4:latest"
+    },
+    {
+      "name": "Polish -gemma4:latest",
+      "prompt": "You are a highly skilled writer. Polish the text sentence by sentence without making major changes. Ensure the output sounds like a native English speaker by correcting grammatical errors and unidiomatic expressions. Provide the result directly—no chatting, no explanations, and no fluff.",
+      "model": "gemma4:latest"
+    }
+  ]
+}
